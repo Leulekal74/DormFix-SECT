@@ -1,4 +1,4 @@
-# DormFix — SECT-4231 Project Management Workspace
+# DormFix Project Management Workspace
 
 Web-based maintenance system for dormitories developed under a hybrid delivery approach (predictive gates with two 2-week Scrum sprints during Weeks 5–8).
 
